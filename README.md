@@ -6,7 +6,7 @@
 
 ## About Me
 
-Data Science student focused on transforming raw data into meaningful insights through statistical analysis, data visualization and business intelligence.
+Data Science focused on transforming raw data into meaningful insights through statistical analysis, data visualization and business intelligence.
 
 Interested in solving real-world problems through data-driven approaches, with hands-on experience in data cleaning, exploratory data analysis, statistical methodology, data quality and reproducible analytical workflows.
 
