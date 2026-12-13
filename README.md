@@ -1,6 +1,6 @@
 # Hi, I'm Octavio Gómez
 
-### Data Science Student | Data Analytics & Business Intelligence
+### Data Science | Data Analytics & Business Intelligence
 
 📍 Mar del Plata, Argentina
 
